@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merriest | Cormorant Garamond</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts for Inter, Poppins, and Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@700&family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
+  <style>
+    /* Custom utility to apply a background gradient to text */
+    .bg-clip-text-gradient {
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+      background-image: linear-gradient(to right, #ffffff, #d1d5db, #87CEEB); /* White, Light Grey, Sky Blue */
+    }
+    .font-poppins {
+        font-family: 'Poppins', sans-serif;
+    }
+    .font-cormorant {
+        font-family: 'Cormorant Garamond', serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-white font-inter p-4 sm:p-8 min-h-screen overflow-x-hidden" style="background-image: linear-gradient(135deg, #0f172a 0%, #64748b 50%, #1f2a3a 100%); background-attachment: fixed;">
+
+  <!-- Header Section -->
+  <header class="text-center pt-8 md:pt-16">
+    <!-- Title with Cormorant Garamond font and italic styling -->
+    <h1 class="text-5xl sm:text-6xl font-extrabold tracking-normal mb-6 font-cormorant italic">
+      <span class="bg-clip-text-gradient">merriest</span>
+    </h1>
+    <!-- Subtitle with added space below -->
+    <p class="text-xl text-white font-medium max-w-2xl mx-auto my-6">
+      Lawyer | Designer<br>
+      Storyteller in Structure & Style
+    </p>
+    <!-- Paragraph with no text shadow and added space below -->
+    <p class="text-lg italic text-white max-w-2xl mx-auto my-10 text-justify">
+      As a lawyer and designer, I combine clarity with visual creativity; Whether drafting contracts or crafting digital experiences, I believe structure and aesthetics can speak the same language.
+    </p>
+  </header>
+
+  <!-- Navigation Bar with added space above -->
+  <nav class="flex justify-center items-center gap-4 sm:gap-8 mt-12 py-3 px-6 rounded-full shadow-lg max-w-xl mx-auto"
+        style="background: linear-gradient(to right, rgba(135, 206, 235, 0.4), rgba(31, 42, 58, 0.4)); backdrop-filter: blur(10px);">
+    <a href="#about" class="text-white hover:text-slate-200 transition-colors duration-300 font-semibold px-4 py-2">About</a>
+    <a href="#projects" class="text-white hover:text-slate-200 transition-colors duration-300 font-semibold px-4 py-2">Projects</a>
+    <a href="#skills" class="text-white hover:text-slate-200 transition-colors duration-300 font-semibold px-4 py-2">Skills</a>
+    <a href="#contact" class="text-white hover:text-slate-200 transition-colors duration-300 font-semibold px-4 py-2">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero py-16 text-center">
+    <!-- Heading aligned with paragraph -->
+    <div class="max-w-2xl mx-auto mt-4">
+      <h2 class="text-3xl font-bold text-white my-6 text-left">welcome to my portfolio</h2>
+      <p class="text-lg text-white text-justify">
+        Hello! I'm Prerna. My career is an unique blend of legal precision and design intuition. I graduated with a law degree and quickly realised that the skills I honed: analytical thinking, annoying attention to detail, and clear communication were valuable in the world of design. I try to thrive on bringing order to chaos, whether it's in a legal document or an user interface. This portfolio is a showcase of how I try to apply a structured yet creative approach to solve problems and create compelling experiences.
+      </p>
+    </div>
+    <div class="text-center">
+      <a class="inline-block mt-8 px-8 py-4 text-white font-bold rounded-full shadow-xl transition-transform transform hover:scale-105"
+        href="#projects"
+        style="background-image: linear-gradient(to right, #87CEEB, #1f2a3a);">
+        View Projects
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="text-center text-xs text-slate-200 p-8">
+    &copy; 2025 Merriest — All rights reserved.
+  </footer>
+</body>
+</html>
